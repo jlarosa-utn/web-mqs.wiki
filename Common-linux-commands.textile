@@ -1,0 +1,4 @@
+ls : muestra todos los directorios y archivos que hay en el directorio donde esta parado.
+ls -ltr : lo mismo que ls mas las propiedades de los archivos y directorios.
+cd /macquarieschool : se mueve al directorio macquarieschool si existe.
+pwd: muestra en el directorio donde se encuentra parado.
